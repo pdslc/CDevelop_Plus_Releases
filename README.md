@@ -6,3 +6,5 @@ It can build WinResource *(.rc)* files which are used for embedding metadata in 
 Download the Installer Setup file and try it for yourself.
 
 Regular Updates will be given but date of update releases are not guaranteed.
+Please Check out my website too https://pdslwebtools.netlify.app
+All Products are original made by PDSL Community
